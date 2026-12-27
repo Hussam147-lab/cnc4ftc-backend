@@ -14,7 +14,7 @@ const { Resend } = require("resend");
 const resend = process.env.RESEND_API_KEY ? new Resend(process.env.RESEND_API_KEY) : null;
 const EMAIL_FROM = process.env.EMAIL_FROM || "onboarding@resend.dev";
 const DEFAULT_FRONTEND_URL = process.env.RENDER
-  ? "https://cnc4ftc-bravebots.netlify.app"
+  ? "https://cnc4ftc.com"
   : "http://localhost:5173";
 const FRONTEND_URL = (process.env.FRONTEND_URL || DEFAULT_FRONTEND_URL).replace(/\/$/, "");
 
