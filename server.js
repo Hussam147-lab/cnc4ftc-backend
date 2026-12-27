@@ -1020,7 +1020,7 @@ app.post("/teams/:teamNumber/send-manage-link", async (req, res) => {
       emailSent,
       message: emailSent
         ? "Your private manage link has been sent to your team's registered email."
-        : "Email delivery is currently limited to verified domains; you can also ask BraveBots admin for your manage link.",
+        : "Email delivery is currently limited to verified domains; you can also ask the CNC4FTC admin for your manage link.",
     });
   } catch (err) {
     console.error("Failed to send manage link:", err);
